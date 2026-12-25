@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fe397094-4bc3-400a-8127-6c1c8f33d793" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.dockerignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/genre-api.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/model_def.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/preprocess.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client/predict.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/inspect_model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/gtzan_cnn_baseline (2).pt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/traced_gtzan_cnn (1).pt2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/traced_gtzan_cnn.pt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Dockerfile" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0019667100950402" />
+      <entry key="MS500" value="1.2973978748884312" />
+      <entry key="S2" value="2.3567471238946265" />
+      <entry key="S5" value="3.4626173382671976" />
+      <entry key="S10" value="4.112795563655488" />
+      <entry key="S30" value="4.776377333730944" />
+      <entry key="S60" value="5.156850653767956" />
+      <entry key="M2" value="5.585318049061755" />
+      <entry key="M5" value="6.844400674949219" />
+      <entry key="M10" value="8.403556412310952" />
+      <entry key="M15" value="9.38311252310038" />
+      <entry key="M30" value="11.2432341914546" />
+      <entry key="H1" value="14.727717798011177" />
+      <entry key="H2" value="20.43843409260448" />
+      <entry key="H4" value="26.24468709496231" />
+      <entry key="D1" value="33.99690369333184" />
+      <entry key="W1" value="35.70285783293538" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="2.2717246685022954E-295" />
+      <entry key="S5" value="1.3884884696470929E-118" />
+      <entry key="S10" value="1.1783414062346678E-59" />
+      <entry key="S30" value="2.2755709431147085E-20" />
+      <entry key="S60" value="1.5084995668261578E-10" />
+      <entry key="M2" value="1.2282099034066441E-5" />
+      <entry key="M5" value="0.010856980005805532" />
+      <entry key="M10" value="0.10419873652858848" />
+      <entry key="M15" value="0.22162345754926233" />
+      <entry key="M30" value="0.490236489342274" />
+      <entry key="H1" value="0.8843346826578923" />
+      <entry key="H2" value="1.45809135035177" />
+      <entry key="H4" value="2.0324427315189397" />
+      <entry key="D1" value="2.8008292240332495" />
+      <entry key="W1" value="2.9704374712554555" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9218186817493608" />
+      <entry key="MS500" value="1.270076207484587" />
+      <entry key="S2" value="2.3411545675278647" />
+      <entry key="S5" value="3.4527738538990733" />
+      <entry key="S10" value="4.106793976171697" />
+      <entry key="S30" value="4.7739285133072435" />
+      <entry key="S60" value="5.155436332588508" />
+      <entry key="M2" value="5.584501800547925" />
+      <entry key="M5" value="6.854678308555631" />
+      <entry key="M10" value="8.506946559957287" />
+      <entry key="M15" value="9.603794496770094" />
+      <entry key="M30" value="11.73244592177211" />
+      <entry key="H1" value="15.610929414136876" />
+      <entry key="H2" value="21.89545670234094" />
+      <entry key="H4" value="28.276337830433853" />
+      <entry key="D1" value="36.79754365815772" />
+      <entry key="W1" value="38.67326646818672" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NyWJuSGjnYg2DLbA5ZBGOCIknW" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.inspect_model.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/User/genre-api/models",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\User\genre-api\models" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-bd0420dd69d0-f23a76ab2c22-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.8311.194" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fe397094-4bc3-400a-8127-6c1c8f33d793" name="Changes" comment="" />
+      <created>1798219719377</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798219719377</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
