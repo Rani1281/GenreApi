@@ -1,4 +1,18 @@
-FROM ubuntu:latest
-LABEL authors="User"
+FROM python:3.14-slim
 
-ENTRYPOINT ["top", "-b"]
+WORKDIR /code
+
+# ffmpeg converts uploads to WAV
+RUN apt-get update && apt-get install -y --no-install-recommends ffmpeg && rm -rf /var/lib/apt/lists/*
+
+COPY requirements.txt .
+
+RUN pip install --no-cache-dir torch==2.16.0 --index-url https://download.pytorch.org/whl/cpu
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY app ./app
+COPY models ./models
+
+EXPOSE 8000
+
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]

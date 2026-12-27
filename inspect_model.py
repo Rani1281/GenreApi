@@ -1,6 +1,6 @@
 import torch
 
-PATH = "models/traced_gtzan_cnn (1).pt2"
+PATH = "models/exported_gtzan_cnn.pt2"
 
 try:
     m = torch.export.load(PATH)
