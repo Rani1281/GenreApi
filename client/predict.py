@@ -23,7 +23,9 @@ def analyze(wav_path: str) -> dict:
             files={'file': (wav_path, f, 'audio/wav')},
             timeout=120,
         )
-    response.raise_for_status()    # raises an error on 4xx / 5xx
+    # response.raise_for_status()    # raises an error on 4xx / 5xx
+    if not response.ok:
+        sys.exit(f"Error {response.status_code}: {response.text}")
     return response.json()
 
 

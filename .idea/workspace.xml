@@ -4,23 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fe397094-4bc3-400a-8127-6c1c8f33d793" name="Changes" comment="finished everything:">
-      <change afterPath="$PROJECT_DIR$/client/song_samples/Daft_Punk_Get_Lucky.mp3" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client/song_samples/Hotel_California_Eagles.mp3" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client/song_samples/Led_Zeppelin_Stairway_To_Heaven.mp3" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client/song_samples/Oasis_Wonderwall.mp3" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client/song_samples/Queen_Bohemian_Rhapsody.mp3" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/models/exported_gtzan_cnn.pt2" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.dockerignore" beforeDir="false" afterPath="$PROJECT_DIR$/.dockerignore" afterDir="false" />
+    <list default="true" id="fe397094-4bc3-400a-8127-6c1c8f33d793" name="Changes" comment="Added file validation and better error handling.">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client/test_samples/too_heavy.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client/test_samples/too_long.mp3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client/test_samples/wrong_format.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/model.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/model.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/model_def.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/analysis.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/preprocess.py" beforeDir="false" afterPath="$PROJECT_DIR$/client/plots.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/client/predict.py" beforeDir="false" afterPath="$PROJECT_DIR$/client/predict.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/inspect_model.py" beforeDir="false" afterPath="$PROJECT_DIR$/inspect_model.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -40,61 +31,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0001864826956781" />
-      <entry key="MS500" value="1.2766173466229345" />
-      <entry key="S2" value="2.849149557140351" />
-      <entry key="S5" value="3.937681297227678" />
-      <entry key="S10" value="4.599681929995169" />
-      <entry key="S30" value="5.646174277652973" />
-      <entry key="S60" value="6.188942520623444" />
-      <entry key="M2" value="6.551885303778526" />
-      <entry key="M5" value="6.839394072306609" />
-      <entry key="M10" value="8.629026123071995" />
-      <entry key="M15" value="14.144822537081494" />
-      <entry key="M30" value="39.64283625317414" />
-      <entry key="H1" value="79.4574149254813" />
-      <entry key="H2" value="116.34199440157522" />
-      <entry key="H4" value="147.10503410278292" />
-      <entry key="D1" value="320.52391452066" />
-      <entry key="W1" value="453.5651382148355" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000049386162" />
+      <entry key="S30" value="1.0104970926426287" />
+      <entry key="S60" value="1.408215158684059" />
+      <entry key="M2" value="3.582474206497103" />
+      <entry key="M5" value="12.244719109351031" />
+      <entry key="M10" value="34.12539072538705" />
+      <entry key="M15" value="56.6862590490001" />
+      <entry key="M30" value="105.38074456206931" />
+      <entry key="H1" value="151.5766502600944" />
+      <entry key="H2" value="184.7816130762572" />
+      <entry key="H4" value="206.19797934024845" />
+      <entry key="D1" value="374.6316132928758" />
+      <entry key="W1" value="648.2037065667747" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="5.4882110158736566E-275" />
-      <entry key="S10" value="1.0149570192826441E-137" />
-      <entry key="S30" value="3.561101891641769E-46" />
-      <entry key="S60" value="3.015675060661383E-23" />
-      <entry key="M2" value="9.634527521059501E-12" />
-      <entry key="M5" value="8.748311250206642E-5" />
-      <entry key="M10" value="0.019760566701937057" />
-      <entry key="M15" value="0.12291626704633503" />
-      <entry key="M30" value="0.7764836907012975" />
-      <entry key="H1" value="1.965200225944345" />
-      <entry key="H2" value="3.1415718906815613" />
-      <entry key="H4" value="4.427214247932691" />
-      <entry key="D1" value="18.254508774412642" />
-      <entry key="W1" value="29.387857435736912" />
+      <entry key="S2" value="2.741578994005317E-285" />
+      <entry key="S5" value="1.4970879010185371E-114" />
+      <entry key="S10" value="1.236216828439327E-57" />
+      <entry key="S30" value="1.3056218007494873E-19" />
+      <entry key="S60" value="4.959485981600058E-10" />
+      <entry key="M2" value="3.445906338514584E-5" />
+      <entry key="M5" value="0.030499953557932544" />
+      <entry key="M10" value="0.30022227147425024" />
+      <entry key="M15" value="0.6455249900553345" />
+      <entry key="M30" value="1.3903762484712208" />
+      <entry key="H1" value="2.0418760920833554" />
+      <entry key="H2" value="2.475044503642153" />
+      <entry key="H4" value="2.758601861670573" />
+      <entry key="D1" value="11.053825791705691" />
+      <entry key="W1" value="29.160964361865272" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9140054635984194" />
-      <entry key="MS500" value="1.2550258855894738" />
-      <entry key="S2" value="2.838177640391115" />
-      <entry key="S5" value="3.9316910962175697" />
-      <entry key="S10" value="4.595950568930397" />
-      <entry key="S30" value="5.643978399165115" />
-      <entry key="S60" value="6.187480535710012" />
-      <entry key="M2" value="6.5510186700186654" />
-      <entry key="M5" value="6.839092236504793" />
-      <entry key="M10" value="8.648480404830819" />
-      <entry key="M15" value="14.26723478056263" />
-      <entry key="M30" value="40.41822206954359" />
-      <entry key="H1" value="81.4213380602062" />
-      <entry key="H2" value="119.48257385254449" />
-      <entry key="H4" value="151.53150632035496" />
-      <entry key="D1" value="338.77768319776214" />
-      <entry key="W1" value="482.95281462712353" />
+      <entry key="MS100" value="0.0034961916833123902" />
+      <entry key="MS500" value="0.32264062261294474" />
+      <entry key="S2" value="0.7536674547791905" />
+      <entry key="S5" value="0.8930420418563821" />
+      <entry key="S10" value="0.945009021748605" />
+      <entry key="S30" value="0.9918185023037855" />
+      <entry key="S60" value="1.3988012840908055" />
+      <entry key="M2" value="3.57770496384517" />
+      <entry key="M5" value="12.272804987313165" />
+      <entry key="M10" value="34.42275788510738" />
+      <entry key="M15" value="57.32851427609114" />
+      <entry key="M30" value="106.76800766930724" />
+      <entry key="H1" value="153.61631358094778" />
+      <entry key="H2" value="187.25532993439438" />
+      <entry key="H4" value="208.95584575481237" />
+      <entry key="D1" value="385.68496447576564" />
+      <entry key="W1" value="677.3644864686773" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
@@ -118,18 +109,21 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "master",
-    "last_opened_file_path": "C:/Users/User/genre-api/client/song_samples",
+    "last_opened_file_path": "C:/Users/User/genre-api/client/test_samples",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "editor.preferences.completion.inline"
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\User\genre-api\client\test_samples" />
       <recent name="C:\Users\User\genre-api\client\song_samples" />
       <recent name="C:\Users\User\genre-api\models" />
     </key>
@@ -157,7 +151,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798233743600</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="finished everything and dockerized">
+      <option name="closed" value="true" />
+      <created>1798360975648</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1798360975648</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -165,6 +167,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Created project structure, requirements, and inspected model type (it's an exported model)." />
-    <option name="LAST_COMMIT_MESSAGE" value="" />
+    <MESSAGE value="finished everything and dockerized" />
+    <MESSAGE value="Added file validation and better error handling." />
+    <option name="LAST_COMMIT_MESSAGE" value="Added file validation and better error handling." />
   </component>
 </project>

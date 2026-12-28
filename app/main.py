@@ -9,17 +9,22 @@ import numpy as np
 import torch
 from fastapi import FastAPI, File, HTTPException, UploadFile
 
+import soundfile as sf
+
 from .analysis import analyze_song, preprocess_fn
 from .model import load_model
 
-ALLOWED_SUFFIXES = {'.wav', '.mp3', '.m4a', '.flac', '.ogg'}
+MAX_UPLOAD_MB = 50
+MAX_SECONDS = 10 * 60
+FORMATS = {'.wav': 'wav', '.mp3': 'mp3', '.m4a': 'mov', '.flac': 'flac', '.ogg': 'ogg'}
 
 state = {}
 
 
-def convert_to_wav(source: Path, target: Path) -> None:
+def convert_to_wav(source: Path, target: Path, input_format: str) -> None:
     subprocess.run(
-        ['ffmpeg', '-y', '-i', str(source), '-vn', '-map_metadata', '-1', str(target)],
+        ['ffmpeg', '-nostdin', '-y', '-f', input_format, '-i', str(source),
+         '-t', str(MAX_SECONDS + 1), '-vn', '-map_metadata', '-1', str(target)],
         check=True, capture_output=True, timeout=120,
     )
 
@@ -51,29 +56,27 @@ def health():
 def predict(file: UploadFile = File(...)):
     name = Path(file.filename or '').name
     suffix = Path(name).suffix.lower()
-    if suffix not in ALLOWED_SUFFIXES:
-        supported = ', '.join(sorted(ALLOWED_SUFFIXES))
-        raise HTTPException(status_code=400, detail='Supported formats: ' + supported)
+    if suffix not in FORMATS:
+        raise HTTPException(400, 'Unsupported file type.')
+    if file.size and file.size > MAX_UPLOAD_MB * 1024 * 1024:
+        raise HTTPException(413, 'File is too large.')
 
     with tempfile.TemporaryDirectory() as tmp:
         source = Path(tmp) / ('upload' + suffix)
+        wav_path = Path(tmp) / 'converted.wav'
         with source.open('wb') as out:
             shutil.copyfileobj(file.file, out)
 
         try:
-            if suffix == '.wav':
-                wav_path = source
-            else:
-                wav_path = Path(tmp) / 'converted.wav'
-                convert_to_wav(source, wav_path)
-
+            convert_to_wav(source, wav_path, FORMATS[suffix])
+            if sf.info(str(wav_path)).duration > MAX_SECONDS:
+                raise HTTPException(413, 'Audio is longer than 10 minutes.')
             report = analyze_song(state['model'], wav_path, state['config'])
-        except subprocess.CalledProcessError as error:
-            logging.error(error.stderr.decode(errors='replace'))
-            raise HTTPException(status_code=400, detail='Could not convert this file.')
+        except HTTPException:
+            raise
         except Exception:
             logging.exception('Analysis failed')
-            raise HTTPException(status_code=400, detail='Could not analyze this file.')
+            raise HTTPException(400, 'Could not process this file.')
 
-        report['song'] = name                 # keep the original file name
+        report['song'] = name
         return report
